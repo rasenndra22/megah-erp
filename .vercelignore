@@ -1,0 +1,17 @@
+# Hanya kode yang diunggah. Sandi, database, dan file pribadi tetap di laptop.
+.env*
+**/.env*
+**/akun_*.txt
+**/*.db
+**/*.db-*
+*.pdf
+*.bat
+_arsip
+.claude
+dist
+node_modules
+**/.venv
+**/__pycache__
+**/.pytest_cache
+backend/tests
+task_plan.md
